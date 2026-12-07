@@ -1,221 +1,221 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<Catch2TestRun name="ConvolutionBenchmarksTests" rng-seed="1361364509" xml-format-version="3" catch2-version="3.15.3" filters="[performance]">
+<Catch2TestRun name="ConvolutionBenchmarksTests" rng-seed="3986429780" xml-format-version="3" catch2-version="3.15.3" filters="[performance]">
   <TestCase name="Convolution Implementation Benchmarks" tags="[.][performance]" filename="/home/runner/work/convolution-benchmarks/convolution-benchmarks/test/ConvolutionAlgorithmBenchmarkTest.cpp" line="16">
-    <BenchmarkResults name="(JohT) kernelPerInputValue Transposed((kernel size 16))" samples="100" resamples="100000" iterations="1" clockResolution="23.4741" estimatedDuration="1.40989e+07">
+    <BenchmarkResults name="(JohT) kernelPerInputValue Transposed((kernel size 16))" samples="100" resamples="100000" iterations="1" clockResolution="29.4589" estimatedDuration="1.35191e+07">
       <!-- All values in nano seconds -->
-      <mean value="140425" lowerBound="139794" upperBound="141138" ci="0.95"/>
-      <standardDeviation value="3406.96" lowerBound="2873.94" upperBound="4134.88" ci="0.95"/>
-      <outliers variance="0.180417" lowMild="0" lowSevere="24" highMild="0" highSevere="16"/>
+      <mean value="135051" lowerBound="134533" upperBound="135781" ci="0.95"/>
+      <standardDeviation value="3116.17" lowerBound="2378.56" upperBound="4089.38" ci="0.95"/>
+      <outliers variance="0.161519" lowMild="1" lowSevere="0" highMild="2" highSevere="13"/>
     </BenchmarkResults>
-    <BenchmarkResults name="(JohT) inputPerKernelValue Transposed((kernel size 16))" samples="100" resamples="100000" iterations="1" clockResolution="23.4741" estimatedDuration="3.9224e+06">
+    <BenchmarkResults name="(JohT) inputPerKernelValue Transposed((kernel size 16))" samples="100" resamples="100000" iterations="1" clockResolution="29.4589" estimatedDuration="3.0078e+06">
       <!-- All values in nano seconds -->
-      <mean value="38725.1" lowerBound="38454.4" upperBound="39168.4" ci="0.95"/>
-      <standardDeviation value="1738.73" lowerBound="1185.03" upperBound="2597.93" ci="0.95"/>
-      <outliers variance="0.424995" lowMild="0" lowSevere="0" highMild="12" highSevere="6"/>
+      <mean value="32803.4" lowerBound="31950.9" upperBound="33824.9" ci="0.95"/>
+      <standardDeviation value="4775.2" lowerBound="4203.54" upperBound="5622.44" ci="0.95"/>
+      <outliers variance="0.894027" lowMild="0" lowSevere="0" highMild="0" highSevere="0"/>
     </BenchmarkResults>
-    <BenchmarkResults name="(JohT) inputPerKernelValue Transposed InnerLoopUnrolled((kernel size 16))" samples="100" resamples="100000" iterations="1" clockResolution="23.4741" estimatedDuration="8.0762e+06">
+    <BenchmarkResults name="(JohT) inputPerKernelValue Transposed InnerLoopUnrolled((kernel size 16))" samples="100" resamples="100000" iterations="1" clockResolution="29.4589" estimatedDuration="9.6184e+06">
       <!-- All values in nano seconds -->
-      <mean value="81978.5" lowerBound="81464.4" upperBound="82554.2" ci="0.95"/>
-      <standardDeviation value="2778.77" lowerBound="2286.14" upperBound="3382.33" ci="0.95"/>
-      <outliers variance="0.296931" lowMild="9" lowSevere="0" highMild="2" highSevere="6"/>
+      <mean value="97900.7" lowerBound="96400.6" upperBound="102784" ci="0.95"/>
+      <standardDeviation value="12411.6" lowerBound="4373.62" upperBound="27670.6" ci="0.95"/>
+      <outliers variance="0.862642" lowMild="0" lowSevere="0" highMild="4" highSevere="18"/>
     </BenchmarkResults>
-    <BenchmarkResults name="(JohT) inputPerKernelValue Transposed OuterLoopUnrolled((kernel size 16))" samples="100" resamples="100000" iterations="1" clockResolution="23.4741" estimatedDuration="1.32213e+07">
+    <BenchmarkResults name="(JohT) inputPerKernelValue Transposed OuterLoopUnrolled((kernel size 16))" samples="100" resamples="100000" iterations="1" clockResolution="29.4589" estimatedDuration="1.3811e+07">
       <!-- All values in nano seconds -->
-      <mean value="133035" lowerBound="132003" upperBound="134170" ci="0.95"/>
-      <standardDeviation value="5519.92" lowerBound="4931.65" upperBound="6371.58" ci="0.95"/>
-      <outliers variance="0.385479" lowMild="0" lowSevere="0" highMild="1" highSevere="0"/>
+      <mean value="138378" lowerBound="137794" upperBound="139219" ci="0.95"/>
+      <standardDeviation value="3548.04" lowerBound="2687.07" upperBound="4688.99" ci="0.95"/>
+      <outliers variance="0.199519" lowMild="0" lowSevere="0" highMild="0" highSevere="22"/>
     </BenchmarkResults>
-    <BenchmarkResults name="(JohT) inputPerKernelValue Transposed Inner&amp;OuterLoopUnrolled((kernel size 16))" samples="100" resamples="100000" iterations="1" clockResolution="23.4741" estimatedDuration="7.2348e+06">
+    <BenchmarkResults name="(JohT) inputPerKernelValue Transposed Inner&amp;OuterLoopUnrolled((kernel size 16))" samples="100" resamples="100000" iterations="1" clockResolution="29.4589" estimatedDuration="9.3859e+06">
       <!-- All values in nano seconds -->
-      <mean value="70290.2" lowerBound="69779.4" upperBound="70909.5" ci="0.95"/>
-      <standardDeviation value="2861.85" lowerBound="2415.05" upperBound="3580.39" ci="0.95"/>
-      <outliers variance="0.375663" lowMild="0" lowSevere="0" highMild="2" highSevere="0"/>
+      <mean value="93718" lowerBound="93366.2" upperBound="94244" ci="0.95"/>
+      <standardDeviation value="2165.98" lowerBound="1600.34" upperBound="2746.7" ci="0.95"/>
+      <outliers variance="0.161546" lowMild="0" lowSevere="0" highMild="1" highSevere="12"/>
     </BenchmarkResults>
-    <BenchmarkResults name="(JohT) inputPerKernelValue Transposed LoopFission((kernel size 16))" samples="100" resamples="100000" iterations="1" clockResolution="23.4741" estimatedDuration="6.6165e+06">
+    <BenchmarkResults name="(JohT) inputPerKernelValue Transposed LoopFission((kernel size 16))" samples="100" resamples="100000" iterations="1" clockResolution="29.4589" estimatedDuration="4.8942e+06">
       <!-- All values in nano seconds -->
-      <mean value="67484.3" lowerBound="66946.9" upperBound="68497.4" ci="0.95"/>
-      <standardDeviation value="3638.61" lowerBound="2326.61" upperBound="6399.42" ci="0.95"/>
-      <outliers variance="0.524327" lowMild="0" lowSevere="0" highMild="5" highSevere="5"/>
+      <mean value="52162.7" lowerBound="50868.3" upperBound="53964.7" ci="0.95"/>
+      <standardDeviation value="7733.07" lowerBound="6080.97" upperBound="9511.67" ci="0.95"/>
+      <outliers variance="0.894241" lowMild="0" lowSevere="0" highMild="1" highSevere="16"/>
     </BenchmarkResults>
-    <BenchmarkResults name="(JohT) inputPerKernelValue Transposed LoopFissionIndexArithmetic((kernel size 16))" samples="100" resamples="100000" iterations="1" clockResolution="23.4741" estimatedDuration="6.6132e+06">
+    <BenchmarkResults name="(JohT) inputPerKernelValue Transposed LoopFissionIndexArithmetic((kernel size 16))" samples="100" resamples="100000" iterations="1" clockResolution="29.4589" estimatedDuration="4.9034e+06">
       <!-- All values in nano seconds -->
-      <mean value="67446.5" lowerBound="67156.3" upperBound="67910.1" ci="0.95"/>
-      <standardDeviation value="1853.8" lowerBound="1294.71" upperBound="2430.33" ci="0.95"/>
-      <outliers variance="0.219059" lowMild="0" lowSevere="0" highMild="0" highSevere="8"/>
+      <mean value="53591.5" lowerBound="51942.5" upperBound="55627.2" ci="0.95"/>
+      <standardDeviation value="9352.47" lowerBound="7944.98" upperBound="10629.3" ci="0.95"/>
+      <outliers variance="0.925563" lowMild="0" lowSevere="0" highMild="0" highSevere="24"/>
     </BenchmarkResults>
-    <BenchmarkResults name="(JohT) kernelPerInputValue Transposed LoopFission((kernel size 16))" samples="100" resamples="100000" iterations="1" clockResolution="23.4741" estimatedDuration="1.34381e+07">
+    <BenchmarkResults name="(JohT) kernelPerInputValue Transposed LoopFission((kernel size 16))" samples="100" resamples="100000" iterations="1" clockResolution="29.4589" estimatedDuration="1.30109e+07">
       <!-- All values in nano seconds -->
-      <mean value="134723" lowerBound="133899" upperBound="135609" ci="0.95"/>
-      <standardDeviation value="4355.91" lowerBound="3866.02" upperBound="5011.57" ci="0.95"/>
-      <outliers variance="0.27743" lowMild="0" lowSevere="0" highMild="0" highSevere="0"/>
+      <mean value="130139" lowerBound="129705" upperBound="130727" ci="0.95"/>
+      <standardDeviation value="2561.02" lowerBound="2024.63" upperBound="3096.82" ci="0.95"/>
+      <outliers variance="0.123181" lowMild="0" lowSevere="0" highMild="1" highSevere="13"/>
     </BenchmarkResults>
-    <BenchmarkResults name="(matlab-like) conv 'full' shape((kernel size 16))" samples="100" resamples="100000" iterations="1" clockResolution="23.4741" estimatedDuration="1.47075e+07">
+    <BenchmarkResults name="(matlab-like) conv 'full' shape((kernel size 16))" samples="100" resamples="100000" iterations="1" clockResolution="29.4589" estimatedDuration="1.24468e+07">
       <!-- All values in nano seconds -->
-      <mean value="148599" lowerBound="147834" upperBound="149604" ci="0.95"/>
-      <standardDeviation value="4454.63" lowerBound="3594.64" upperBound="5921.5" ci="0.95"/>
-      <outliers variance="0.248246" lowMild="0" lowSevere="0" highMild="7" highSevere="1"/>
+      <mean value="127431" lowerBound="125747" upperBound="130081" ci="0.95"/>
+      <standardDeviation value="10626.7" lowerBound="7560.9" upperBound="14641.4" ci="0.95"/>
+      <outliers variance="0.727696" lowMild="0" lowSevere="0" highMild="3" highSevere="22"/>
     </BenchmarkResults>
-    <BenchmarkResults name="(matlab-like) conv 'valid' shape pre padded((kernel size 16))" samples="100" resamples="100000" iterations="1" clockResolution="23.4741" estimatedDuration="1.88046e+07">
+    <BenchmarkResults name="(matlab-like) conv 'valid' shape pre padded((kernel size 16))" samples="100" resamples="100000" iterations="1" clockResolution="29.4589" estimatedDuration="1.67231e+07">
       <!-- All values in nano seconds -->
-      <mean value="196648" lowerBound="193392" upperBound="200508" ci="0.95"/>
-      <standardDeviation value="18045.4" lowerBound="14197.7" upperBound="22938.7" ci="0.95"/>
-      <outliers variance="0.758999" lowMild="2" lowSevere="2" highMild="3" highSevere="11"/>
+      <mean value="169526" lowerBound="167716" upperBound="172342" ci="0.95"/>
+      <standardDeviation value="11270.9" lowerBound="8104.44" upperBound="15211.2" ci="0.95"/>
+      <outliers variance="0.625521" lowMild="0" lowSevere="0" highMild="0" highSevere="24"/>
     </BenchmarkResults>
-    <BenchmarkResults name="(wilczek) Single((kernel size 16))" samples="100" resamples="100000" iterations="1" clockResolution="23.4741" estimatedDuration="1.81964e+07">
+    <BenchmarkResults name="(wilczek) Single((kernel size 16))" samples="100" resamples="100000" iterations="1" clockResolution="29.4589" estimatedDuration="1.60105e+07">
       <!-- All values in nano seconds -->
-      <mean value="186024" lowerBound="184423" upperBound="188561" ci="0.95"/>
-      <standardDeviation value="10067.8" lowerBound="7311.32" upperBound="15973.5" ci="0.95"/>
-      <outliers variance="0.524445" lowMild="0" lowSevere="0" highMild="6" highSevere="4"/>
+      <mean value="163249" lowerBound="161361" upperBound="166663" ci="0.95"/>
+      <standardDeviation value="12556.4" lowerBound="8213.33" upperBound="20652.1" ci="0.95"/>
+      <outliers variance="0.687058" lowMild="0" lowSevere="0" highMild="5" highSevere="6"/>
     </BenchmarkResults>
-    <BenchmarkResults name="(wilczek) Inner-Loop Vectorization((kernel size 16))" samples="100" resamples="100000" iterations="1" clockResolution="23.4741" estimatedDuration="1.32725e+07">
+    <BenchmarkResults name="(wilczek) Inner-Loop Vectorization((kernel size 16))" samples="100" resamples="100000" iterations="1" clockResolution="29.4589" estimatedDuration="9.3428e+06">
       <!-- All values in nano seconds -->
-      <mean value="122339" lowerBound="121594" upperBound="123226" ci="0.95"/>
-      <standardDeviation value="4164.89" lowerBound="3521.34" upperBound="5222.54" ci="0.95"/>
-      <outliers variance="0.297044" lowMild="0" lowSevere="0" highMild="1" highSevere="0"/>
+      <mean value="96903" lowerBound="95200" upperBound="99259" ci="0.95"/>
+      <standardDeviation value="10123.7" lowerBound="7794.07" upperBound="12696.1" ci="0.95"/>
+      <outliers variance="0.810374" lowMild="0" lowSevere="0" highMild="0" highSevere="23"/>
     </BenchmarkResults>
-    <BenchmarkResults name="(wilczek) Outer-Loop Vectorization((kernel size 16))" samples="100" resamples="100000" iterations="1" clockResolution="23.4741" estimatedDuration="2.24257e+07">
+    <BenchmarkResults name="(wilczek) Outer-Loop Vectorization((kernel size 16))" samples="100" resamples="100000" iterations="1" clockResolution="29.4589" estimatedDuration="2.13607e+07">
       <!-- All values in nano seconds -->
-      <mean value="226574" lowerBound="225497" upperBound="227709" ci="0.95"/>
-      <standardDeviation value="5616.25" lowerBound="4884.46" upperBound="6572.46" ci="0.95"/>
-      <outliers variance="0.18082" lowMild="0" lowSevere="0" highMild="1" highSevere="0"/>
+      <mean value="213862" lowerBound="213004" upperBound="215004" ci="0.95"/>
+      <standardDeviation value="5013.07" lowerBound="4115.38" upperBound="6309.83" ci="0.95"/>
+      <outliers variance="0.170787" lowMild="0" lowSevere="0" highMild="12" highSevere="5"/>
     </BenchmarkResults>
-    <BenchmarkResults name="(wilczek) Outer- and Inner-Loop Vectorization((kernel size 16))" samples="100" resamples="100000" iterations="1" clockResolution="23.4741" estimatedDuration="9.8037e+06">
+    <BenchmarkResults name="(wilczek) Outer- and Inner-Loop Vectorization((kernel size 16))" samples="100" resamples="100000" iterations="1" clockResolution="29.4589" estimatedDuration="1.09588e+07">
       <!-- All values in nano seconds -->
-      <mean value="97687.6" lowerBound="96888.1" upperBound="98850.4" ci="0.95"/>
-      <standardDeviation value="4848.06" lowerBound="3616.08" upperBound="7687.55" ci="0.95"/>
-      <outliers variance="0.474768" lowMild="0" lowSevere="0" highMild="6" highSevere="3"/>
+      <mean value="109917" lowerBound="109378" upperBound="110786" ci="0.95"/>
+      <standardDeviation value="3438.87" lowerBound="2408.4" upperBound="5120.03" ci="0.95"/>
+      <outliers variance="0.267485" lowMild="0" lowSevere="0" highMild="2" highSevere="11"/>
     </BenchmarkResults>
-    <BenchmarkResults name="(wilczek) AVX NoAlign Inner-Loop Vectorization((kernel size 16))" samples="100" resamples="100000" iterations="1" clockResolution="23.4741" estimatedDuration="3.1969e+06">
+    <BenchmarkResults name="(wilczek) AVX NoAlign Inner-Loop Vectorization((kernel size 16))" samples="100" resamples="100000" iterations="1" clockResolution="29.4589" estimatedDuration="3.0787e+06">
       <!-- All values in nano seconds -->
-      <mean value="32398.9" lowerBound="32111.1" upperBound="32935.5" ci="0.95"/>
-      <standardDeviation value="1949.65" lowerBound="1266.14" upperBound="3149.4" ci="0.95"/>
-      <outliers variance="0.57498" lowMild="12" lowSevere="0" highMild="1" highSevere="15"/>
+      <mean value="32600.3" lowerBound="32032.7" upperBound="33535.3" ci="0.95"/>
+      <standardDeviation value="3621.6" lowerBound="2579.79" upperBound="6174.2" ci="0.95"/>
+      <outliers variance="0.831067" lowMild="0" lowSevere="0" highMild="1" highSevere="1"/>
     </BenchmarkResults>
-    <BenchmarkResults name="(wilczek) AVX NoAlign Outer-Loop Vectorization((kernel size 16))" samples="100" resamples="100000" iterations="2" clockResolution="23.4741" estimatedDuration="4.0276e+06">
+    <BenchmarkResults name="(wilczek) AVX NoAlign Outer-Loop Vectorization((kernel size 16))" samples="100" resamples="100000" iterations="2" clockResolution="29.4589" estimatedDuration="3.5298e+06">
       <!-- All values in nano seconds -->
-      <mean value="20581.3" lowerBound="20402.8" upperBound="20814.3" ci="0.95"/>
-      <standardDeviation value="1030.54" lowerBound="822.148" upperBound="1357.28" ci="0.95"/>
-      <outliers variance="0.48442" lowMild="0" lowSevere="0" highMild="4" highSevere="1"/>
+      <mean value="18650.7" lowerBound="18222.2" upperBound="19210.9" ci="0.95"/>
+      <standardDeviation value="2482.87" lowerBound="2056" upperBound="2998.81" ci="0.95"/>
+      <outliers variance="0.873172" lowMild="0" lowSevere="0" highMild="0" highSevere="21"/>
     </BenchmarkResults>
-    <BenchmarkResults name="(wilczek) AVX NoAlign Outer- and Inner-Loop Vectorization((kernel size 16))" samples="100" resamples="100000" iterations="2" clockResolution="23.4741" estimatedDuration="4.3166e+06">
+    <BenchmarkResults name="(wilczek) AVX NoAlign Outer- and Inner-Loop Vectorization((kernel size 16))" samples="100" resamples="100000" iterations="2" clockResolution="29.4589" estimatedDuration="3.5698e+06">
       <!-- All values in nano seconds -->
-      <mean value="21116.4" lowerBound="20940.5" upperBound="21365" ci="0.95"/>
-      <standardDeviation value="1057.85" lowerBound="808.462" upperBound="1408.57" ci="0.95"/>
-      <outliers variance="0.484435" lowMild="0" lowSevere="0" highMild="6" highSevere="1"/>
+      <mean value="21798.8" lowerBound="20534.3" upperBound="23379" ci="0.95"/>
+      <standardDeviation value="7235.54" lowerBound="6063.23" upperBound="8394.3" ci="0.95"/>
+      <outliers variance="0.978638" lowMild="0" lowSevere="0" highMild="8" highSevere="13"/>
     </BenchmarkResults>
-    <BenchmarkResults name="(chaowang15) convolve1D((kernel size 16))" samples="100" resamples="100000" iterations="1" clockResolution="23.4741" estimatedDuration="1.41185e+07">
+    <BenchmarkResults name="(chaowang15) convolve1D((kernel size 16))" samples="100" resamples="100000" iterations="1" clockResolution="29.4589" estimatedDuration="1.21062e+07">
       <!-- All values in nano seconds -->
-      <mean value="144690" lowerBound="143272" upperBound="147155" ci="0.95"/>
-      <standardDeviation value="9326.13" lowerBound="6304.76" upperBound="16458" ci="0.95"/>
-      <outliers variance="0.605543" lowMild="0" lowSevere="0" highMild="7" highSevere="5"/>
+      <mean value="123596" lowerBound="121567" upperBound="126839" ci="0.95"/>
+      <standardDeviation value="12848.8" lowerBound="8919.59" upperBound="17382.9" ci="0.95"/>
+      <outliers variance="0.810279" lowMild="0" lowSevere="0" highMild="0" highSevere="22"/>
     </BenchmarkResults>
-    <BenchmarkResults name="(JohT) kernelPerInputValue Transposed((kernel size 512))" samples="100" resamples="100000" iterations="1" clockResolution="23.4741" estimatedDuration="7.33912e+07">
+    <BenchmarkResults name="(JohT) kernelPerInputValue Transposed((kernel size 512))" samples="100" resamples="100000" iterations="1" clockResolution="29.4589" estimatedDuration="6.88214e+07">
       <!-- All values in nano seconds -->
-      <mean value="704712" lowerBound="690487" upperBound="727654" ci="0.95"/>
-      <standardDeviation value="90190.3" lowerBound="62761.6" upperBound="162841" ci="0.95"/>
-      <outliers variance="0.86278" lowMild="0" lowSevere="0" highMild="0" highSevere="1"/>
+      <mean value="694821" lowerBound="689521" upperBound="713837" ci="0.95"/>
+      <standardDeviation value="45383.4" lowerBound="12733.5" upperBound="103534" ci="0.95"/>
+      <outliers variance="0.615464" lowMild="0" lowSevere="0" highMild="2" highSevere="8"/>
     </BenchmarkResults>
-    <BenchmarkResults name="(JohT) inputPerKernelValue Transposed((kernel size 512))" samples="100" resamples="100000" iterations="1" clockResolution="23.4741" estimatedDuration="1.2615e+08">
+    <BenchmarkResults name="(JohT) inputPerKernelValue Transposed((kernel size 512))" samples="100" resamples="100000" iterations="1" clockResolution="29.4589" estimatedDuration="8.11346e+07">
       <!-- All values in nano seconds -->
-      <mean value="1.24888e+06" lowerBound="1.24279e+06" upperBound="1.25476e+06" ci="0.95"/>
-      <standardDeviation value="30471.6" lowerBound="27146" upperBound="34475.6" ci="0.95"/>
-      <outliers variance="0.180525" lowMild="0" lowSevere="0" highMild="1" highSevere="0"/>
+      <mean value="816152" lowerBound="810826" upperBound="838427" ci="0.95"/>
+      <standardDeviation value="46429.9" lowerBound="3214.09" upperBound="108213" ci="0.95"/>
+      <outliers variance="0.544859" lowMild="4" lowSevere="15" highMild="6" highSevere="4"/>
     </BenchmarkResults>
-    <BenchmarkResults name="(JohT) inputPerKernelValue Transposed InnerLoopUnrolled((kernel size 512))" samples="100" resamples="100000" iterations="1" clockResolution="23.4741" estimatedDuration="2.5269e+08">
+    <BenchmarkResults name="(JohT) inputPerKernelValue Transposed InnerLoopUnrolled((kernel size 512))" samples="100" resamples="100000" iterations="1" clockResolution="29.4589" estimatedDuration="3.06987e+08">
       <!-- All values in nano seconds -->
-      <mean value="2.52249e+06" lowerBound="2.5105e+06" upperBound="2.53402e+06" ci="0.95"/>
-      <standardDeviation value="59673" lowerBound="52950.4" upperBound="70877" ci="0.95"/>
-      <outliers variance="0.170954" lowMild="0" lowSevere="0" highMild="1" highSevere="0"/>
+      <mean value="3.06709e+06" lowerBound="3.06408e+06" upperBound="3.07569e+06" ci="0.95"/>
+      <standardDeviation value="23760.7" lowerBound="10595.4" upperBound="51091" ci="0.95"/>
+      <outliers variance="0.0099" lowMild="0" lowSevere="0" highMild="4" highSevere="13"/>
     </BenchmarkResults>
-    <BenchmarkResults name="(JohT) inputPerKernelValue Transposed OuterLoopUnrolled((kernel size 512))" samples="100" resamples="100000" iterations="1" clockResolution="23.4741" estimatedDuration="4.21456e+08">
+    <BenchmarkResults name="(JohT) inputPerKernelValue Transposed OuterLoopUnrolled((kernel size 512))" samples="100" resamples="100000" iterations="1" clockResolution="29.4589" estimatedDuration="4.30817e+08">
       <!-- All values in nano seconds -->
-      <mean value="4.23178e+06" lowerBound="4.21899e+06" upperBound="4.2452e+06" ci="0.95"/>
-      <standardDeviation value="67027.1" lowerBound="58467.8" upperBound="77452.7" ci="0.95"/>
-      <outliers variance="0.0849551" lowMild="0" lowSevere="0" highMild="4" highSevere="0"/>
+      <mean value="4.31365e+06" lowerBound="4.31114e+06" upperBound="4.31724e+06" ci="0.95"/>
+      <standardDeviation value="15093.9" lowerBound="11741.1" upperBound="20696.5" ci="0.95"/>
+      <outliers variance="0.0099" lowMild="0" lowSevere="0" highMild="4" highSevere="3"/>
     </BenchmarkResults>
-    <BenchmarkResults name="(JohT) inputPerKernelValue Transposed Inner&amp;OuterLoopUnrolled((kernel size 512))" samples="100" resamples="100000" iterations="1" clockResolution="23.4741" estimatedDuration="2.27554e+08">
+    <BenchmarkResults name="(JohT) inputPerKernelValue Transposed Inner&amp;OuterLoopUnrolled((kernel size 512))" samples="100" resamples="100000" iterations="1" clockResolution="29.4589" estimatedDuration="3.00086e+08">
       <!-- All values in nano seconds -->
-      <mean value="2.29197e+06" lowerBound="2.28028e+06" upperBound="2.30294e+06" ci="0.95"/>
-      <standardDeviation value="57950.5" lowerBound="50741.2" upperBound="67040.1" ci="0.95"/>
-      <outliers variance="0.190224" lowMild="0" lowSevere="0" highMild="0" highSevere="0"/>
+      <mean value="3.01708e+06" lowerBound="3.00474e+06" upperBound="3.05079e+06" ci="0.95"/>
+      <standardDeviation value="96113.4" lowerBound="39904" upperBound="201608" ci="0.95"/>
+      <outliers variance="0.267929" lowMild="3" lowSevere="0" highMild="5" highSevere="16"/>
     </BenchmarkResults>
-    <BenchmarkResults name="(JohT) inputPerKernelValue Transposed LoopFission((kernel size 512))" samples="100" resamples="100000" iterations="1" clockResolution="23.4741" estimatedDuration="1.79805e+08">
+    <BenchmarkResults name="(JohT) inputPerKernelValue Transposed LoopFission((kernel size 512))" samples="100" resamples="100000" iterations="1" clockResolution="29.4589" estimatedDuration="1.41355e+08">
       <!-- All values in nano seconds -->
-      <mean value="1.79837e+06" lowerBound="1.79132e+06" upperBound="1.80565e+06" ci="0.95"/>
-      <standardDeviation value="36446.9" lowerBound="31800.2" upperBound="42383.1" ci="0.95"/>
-      <outliers variance="0.132544" lowMild="7" lowSevere="0" highMild="7" highSevere="1"/>
+      <mean value="1.42204e+06" lowerBound="1.41467e+06" upperBound="1.44598e+06" ci="0.95"/>
+      <standardDeviation value="58962.7" lowerBound="7947.18" upperBound="130614" ci="0.95"/>
+      <outliers variance="0.385458" lowMild="0" lowSevere="0" highMild="5" highSevere="3"/>
     </BenchmarkResults>
-    <BenchmarkResults name="(JohT) inputPerKernelValue Transposed LoopFissionIndexArithmetic((kernel size 512))" samples="100" resamples="100000" iterations="1" clockResolution="23.4741" estimatedDuration="1.79666e+08">
+    <BenchmarkResults name="(JohT) inputPerKernelValue Transposed LoopFissionIndexArithmetic((kernel size 512))" samples="100" resamples="100000" iterations="1" clockResolution="29.4589" estimatedDuration="1.41476e+08">
       <!-- All values in nano seconds -->
-      <mean value="1.79706e+06" lowerBound="1.79051e+06" upperBound="1.80348e+06" ci="0.95"/>
-      <standardDeviation value="32963.5" lowerBound="29106.4" upperBound="37481.4" ci="0.95"/>
-      <outliers variance="0.113313" lowMild="0" lowSevere="0" highMild="1" highSevere="0"/>
+      <mean value="1.41337e+06" lowerBound="1.41004e+06" upperBound="1.42436e+06" ci="0.95"/>
+      <standardDeviation value="27625" lowerBound="9216.49" upperBound="61694.7" ci="0.95"/>
+      <outliers variance="0.123088" lowMild="0" lowSevere="0" highMild="2" highSevere="4"/>
     </BenchmarkResults>
-    <BenchmarkResults name="(JohT) kernelPerInputValue Transposed LoopFission((kernel size 512))" samples="100" resamples="100000" iterations="1" clockResolution="23.4741" estimatedDuration="1.23648e+08">
+    <BenchmarkResults name="(JohT) kernelPerInputValue Transposed LoopFission((kernel size 512))" samples="100" resamples="100000" iterations="1" clockResolution="29.4589" estimatedDuration="1.05891e+08">
       <!-- All values in nano seconds -->
-      <mean value="1.23761e+06" lowerBound="1.2317e+06" upperBound="1.24279e+06" ci="0.95"/>
-      <standardDeviation value="28213.7" lowerBound="24367.8" upperBound="32297.3" ci="0.95"/>
-      <outliers variance="0.161311" lowMild="3" lowSevere="0" highMild="0" highSevere="0"/>
+      <mean value="1.06266e+06" lowerBound="1.05681e+06" upperBound="1.09004e+06" ci="0.95"/>
+      <standardDeviation value="55121.4" lowerBound="4919.2" upperBound="131071" ci="0.95"/>
+      <outliers variance="0.504297" lowMild="0" lowSevere="0" highMild="3" highSevere="10"/>
     </BenchmarkResults>
-    <BenchmarkResults name="(matlab-like) conv 'full' shape((kernel size 512))" samples="100" resamples="100000" iterations="1" clockResolution="23.4741" estimatedDuration="5.35317e+08">
+    <BenchmarkResults name="(matlab-like) conv 'full' shape((kernel size 512))" samples="100" resamples="100000" iterations="1" clockResolution="29.4589" estimatedDuration="7.48421e+08">
       <!-- All values in nano seconds -->
-      <mean value="5.37696e+06" lowerBound="5.36171e+06" upperBound="5.39713e+06" ci="0.95"/>
-      <standardDeviation value="88540.4" lowerBound="68948.7" upperBound="135031" ci="0.95"/>
-      <outliers variance="0.0942375" lowMild="0" lowSevere="0" highMild="1" highSevere="1"/>
+      <mean value="7.48517e+06" lowerBound="7.4829e+06" upperBound="7.48866e+06" ci="0.95"/>
+      <standardDeviation value="14191.5" lowerBound="10468.9" upperBound="20876.3" ci="0.95"/>
+      <outliers variance="0.0099" lowMild="0" lowSevere="0" highMild="5" highSevere="2"/>
     </BenchmarkResults>
-    <BenchmarkResults name="(matlab-like) conv 'valid' shape pre padded((kernel size 512))" samples="100" resamples="100000" iterations="1" clockResolution="23.4741" estimatedDuration="5.66722e+08">
+    <BenchmarkResults name="(matlab-like) conv 'valid' shape pre padded((kernel size 512))" samples="100" resamples="100000" iterations="1" clockResolution="29.4589" estimatedDuration="7.88175e+08">
       <!-- All values in nano seconds -->
-      <mean value="5.79226e+06" lowerBound="5.76183e+06" upperBound="5.81948e+06" ci="0.95"/>
-      <standardDeviation value="146532" lowerBound="128771" upperBound="166504" ci="0.95"/>
-      <outliers variance="0.190234" lowMild="1" lowSevere="0" highMild="0" highSevere="0"/>
+      <mean value="7.86541e+06" lowerBound="7.85048e+06" upperBound="7.91736e+06" ci="0.95"/>
+      <standardDeviation value="126394" lowerBound="40144.3" upperBound="285966" ci="0.95"/>
+      <outliers variance="0.0850989" lowMild="0" lowSevere="0" highMild="10" highSevere="7"/>
     </BenchmarkResults>
-    <BenchmarkResults name="(wilczek) Single((kernel size 512))" samples="100" resamples="100000" iterations="1" clockResolution="23.4741" estimatedDuration="6.03953e+08">
+    <BenchmarkResults name="(wilczek) Single((kernel size 512))" samples="100" resamples="100000" iterations="1" clockResolution="29.4589" estimatedDuration="7.8622e+08">
       <!-- All values in nano seconds -->
-      <mean value="6.01983e+06" lowerBound="6.00391e+06" upperBound="6.03525e+06" ci="0.95"/>
-      <standardDeviation value="79959.8" lowerBound="70811.9" upperBound="90823.6" ci="0.95"/>
-      <outliers variance="0.0656605" lowMild="0" lowSevere="0" highMild="0" highSevere="0"/>
+      <mean value="7.8803e+06" lowerBound="7.85896e+06" upperBound="7.93949e+06" ci="0.95"/>
+      <standardDeviation value="161438" lowerBound="27893.2" upperBound="331681" ci="0.95"/>
+      <outliers variance="0.132703" lowMild="0" lowSevere="0" highMild="9" highSevere="4"/>
     </BenchmarkResults>
-    <BenchmarkResults name="(wilczek) Inner-Loop Vectorization((kernel size 512))" samples="100" resamples="100000" iterations="1" clockResolution="23.4741" estimatedDuration="3.64655e+08">
+    <BenchmarkResults name="(wilczek) Inner-Loop Vectorization((kernel size 512))" samples="100" resamples="100000" iterations="1" clockResolution="29.4589" estimatedDuration="2.80737e+08">
       <!-- All values in nano seconds -->
-      <mean value="3.63936e+06" lowerBound="3.63022e+06" upperBound="3.65042e+06" ci="0.95"/>
-      <standardDeviation value="51030.3" lowerBound="41001" upperBound="71105.1" ci="0.95"/>
-      <outliers variance="0.0661059" lowMild="4" lowSevere="0" highMild="8" highSevere="2"/>
+      <mean value="2.84169e+06" lowerBound="2.81778e+06" upperBound="2.91767e+06" ci="0.95"/>
+      <standardDeviation value="195359" lowerBound="68796.9" upperBound="429178" ci="0.95"/>
+      <outliers variance="0.636032" lowMild="0" lowSevere="0" highMild="3" highSevere="10"/>
     </BenchmarkResults>
-    <BenchmarkResults name="(wilczek) Outer-Loop Vectorization((kernel size 512))" samples="100" resamples="100000" iterations="1" clockResolution="23.4741" estimatedDuration="7.15215e+08">
+    <BenchmarkResults name="(wilczek) Outer-Loop Vectorization((kernel size 512))" samples="100" resamples="100000" iterations="1" clockResolution="29.4589" estimatedDuration="8.68644e+08">
       <!-- All values in nano seconds -->
-      <mean value="7.16598e+06" lowerBound="7.15401e+06" upperBound="7.17765e+06" ci="0.95"/>
-      <standardDeviation value="60618.9" lowerBound="52337.1" upperBound="71900" ci="0.95"/>
-      <outliers variance="0.0099" lowMild="3" lowSevere="0" highMild="2" highSevere="0"/>
+      <mean value="8.69257e+06" lowerBound="8.68999e+06" upperBound="8.69709e+06" ci="0.95"/>
+      <standardDeviation value="16999.4" lowerBound="10625.7" upperBound="27934.7" ci="0.95"/>
+      <outliers variance="0.0099" lowMild="0" lowSevere="0" highMild="3" highSevere="2"/>
     </BenchmarkResults>
-    <BenchmarkResults name="(wilczek) Outer- and Inner-Loop Vectorization((kernel size 512))" samples="100" resamples="100000" iterations="1" clockResolution="23.4741" estimatedDuration="2.92062e+08">
+    <BenchmarkResults name="(wilczek) Outer- and Inner-Loop Vectorization((kernel size 512))" samples="100" resamples="100000" iterations="1" clockResolution="29.4589" estimatedDuration="3.34734e+08">
       <!-- All values in nano seconds -->
-      <mean value="2.93995e+06" lowerBound="2.92904e+06" upperBound="2.94985e+06" ci="0.95"/>
-      <standardDeviation value="52852.6" lowerBound="45850.6" upperBound="62480.6" ci="0.95"/>
-      <outliers variance="0.10415" lowMild="1" lowSevere="0" highMild="0" highSevere="0"/>
+      <mean value="3.36197e+06" lowerBound="3.35434e+06" upperBound="3.38827e+06" ci="0.95"/>
+      <standardDeviation value="65007.4" lowerBound="19041" upperBound="147934" ci="0.95"/>
+      <outliers variance="0.122937" lowMild="0" lowSevere="0" highMild="4" highSevere="6"/>
     </BenchmarkResults>
-    <BenchmarkResults name="(wilczek) AVX NoAlign Inner-Loop Vectorization((kernel size 512))" samples="100" resamples="100000" iterations="1" clockResolution="23.4741" estimatedDuration="6.98599e+07">
+    <BenchmarkResults name="(wilczek) AVX NoAlign Inner-Loop Vectorization((kernel size 512))" samples="100" resamples="100000" iterations="1" clockResolution="29.4589" estimatedDuration="7.5453e+07">
       <!-- All values in nano seconds -->
-      <mean value="701919" lowerBound="697849" upperBound="706051" ci="0.95"/>
-      <standardDeviation value="20906" lowerBound="18439.8" upperBound="24204.1" ci="0.95"/>
-      <outliers variance="0.248093" lowMild="0" lowSevere="0" highMild="1" highSevere="0"/>
+      <mean value="758781" lowerBound="756393" upperBound="763617" ci="0.95"/>
+      <standardDeviation value="16642.5" lowerBound="9940.62" upperBound="29760.4" ci="0.95"/>
+      <outliers variance="0.151685" lowMild="20" lowSevere="0" highMild="2" highSevere="8"/>
     </BenchmarkResults>
-    <BenchmarkResults name="(wilczek) AVX NoAlign Outer-Loop Vectorization((kernel size 512))" samples="100" resamples="100000" iterations="1" clockResolution="23.4741" estimatedDuration="7.18746e+07">
+    <BenchmarkResults name="(wilczek) AVX NoAlign Outer-Loop Vectorization((kernel size 512))" samples="100" resamples="100000" iterations="1" clockResolution="29.4589" estimatedDuration="9.68737e+07">
       <!-- All values in nano seconds -->
-      <mean value="719782" lowerBound="716834" upperBound="722845" ci="0.95"/>
-      <standardDeviation value="15441.1" lowerBound="13595.6" upperBound="17404.8" ci="0.95"/>
-      <outliers variance="0.142361" lowMild="0" lowSevere="0" highMild="15" highSevere="0"/>
+      <mean value="968835" lowerBound="968163" upperBound="969908" ci="0.95"/>
+      <standardDeviation value="4244.52" lowerBound="2919.12" upperBound="6913.29" ci="0.95"/>
+      <outliers variance="0.0099" lowMild="0" lowSevere="3" highMild="4" highSevere="8"/>
     </BenchmarkResults>
-    <BenchmarkResults name="(wilczek) AVX NoAlign Outer- and Inner-Loop Vectorization((kernel size 512))" samples="100" resamples="100000" iterations="1" clockResolution="23.4741" estimatedDuration="2.98575e+07">
+    <BenchmarkResults name="(wilczek) AVX NoAlign Outer- and Inner-Loop Vectorization((kernel size 512))" samples="100" resamples="100000" iterations="1" clockResolution="29.4589" estimatedDuration="2.94705e+07">
       <!-- All values in nano seconds -->
-      <mean value="299976" lowerBound="298300" upperBound="301773" ci="0.95"/>
-      <standardDeviation value="8882.65" lowerBound="7553.62" upperBound="10954.6" ci="0.95"/>
-      <outliers variance="0.247954" lowMild="2" lowSevere="0" highMild="2" highSevere="0"/>
+      <mean value="294887" lowerBound="293725" upperBound="296564" ci="0.95"/>
+      <standardDeviation value="7062.02" lowerBound="5359.77" upperBound="9915.53" ci="0.95"/>
+      <outliers variance="0.171173" lowMild="0" lowSevere="0" highMild="2" highSevere="1"/>
     </BenchmarkResults>
-    <BenchmarkResults name="(chaowang15) convolve1D((kernel size 512))" samples="100" resamples="100000" iterations="1" clockResolution="23.4741" estimatedDuration="5.51099e+08">
+    <BenchmarkResults name="(chaowang15) convolve1D((kernel size 512))" samples="100" resamples="100000" iterations="1" clockResolution="29.4589" estimatedDuration="7.61951e+08">
       <!-- All values in nano seconds -->
-      <mean value="5.41241e+06" lowerBound="5.40044e+06" upperBound="5.42445e+06" ci="0.95"/>
-      <standardDeviation value="61315.3" lowerBound="52327.8" upperBound="72723.5" ci="0.95"/>
-      <outliers variance="0.0099" lowMild="8" lowSevere="0" highMild="4" highSevere="1"/>
+      <mean value="7.61366e+06" lowerBound="7.60779e+06" upperBound="7.62359e+06" ci="0.95"/>
+      <standardDeviation value="38127.1" lowerBound="26371.2" upperBound="61705.9" ci="0.95"/>
+      <outliers variance="0.0099" lowMild="0" lowSevere="0" highMild="3" highSevere="6"/>
     </BenchmarkResults>
     <OverallResult success="true" skips="0"/>
   </TestCase>
